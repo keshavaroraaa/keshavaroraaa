@@ -1,11 +1,11 @@
-[![Keshav Arora — Full Stack Developer](./midnight.svg)](https://www.keshavarora.xyz/home)
+[![Keshav Arora — Full Stack Developer](./night-roles.svg)](https://www.keshavarora.xyz/home)
 
 <p align="center">
-  <a href="https://www.keshavarora.xyz/home"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.keshavarora.xyz/resume.pdf">Résumé</a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/keshavaroraaa">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://x.com/keshav_aroraaaa">X</a> &nbsp; · &nbsp;
-  <a href="mailto:arorakeshav762@gmail.com">Email</a>
+<a href="https://www.keshavarora.xyz/home"><img src="./portfolio.svg" alt="Portfolio" height="44"></a> &nbsp;
+<a href="https://www.keshavarora.xyz/resume.pdf"><img src="./resume.svg" alt="Résumé" height="44"></a> &nbsp;
+<a href="https://www.linkedin.com/in/keshavaroraaa"><img src="./linkedin.svg" alt="LinkedIn" height="44"></a> &nbsp;
+<a href="https://x.com/keshav_aroraaaa"><img src="./x.svg" alt="X" height="44"></a> &nbsp;
+<a href="mailto:arorakeshav762@gmail.com"><img src="./mail.svg" alt="Email" height="44"></a>
 </p>
 
 I build **collaborative web apps**. I’m especially interested in how two people can edit the same document without losing each other’s changes.

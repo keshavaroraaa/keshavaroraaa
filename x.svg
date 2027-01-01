@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="44" viewBox="0 0 92 44">
+<title>X</title><defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#19223a"/><stop offset="1" stop-color="#0c1120"/></linearGradient><clipPath id="r"><rect y="3" width="92" height="38" rx="12"/></clipPath></defs>
+<rect x=".5" y="3.5" width="91" height="37" rx="11.5" fill="url(#bg)" stroke="#374567"/>
+
+<g transform="translate(36 13) scale(.75)" fill="none" stroke="white" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M2 3h6l14 18h-6zM21 3l-7.8 8.2M3 21l7.8-8.2"/></g>
+
+</svg>
