@@ -1,23 +1,39 @@
-![Keshav Arora — full-stack web development](assets/intro.svg)
+[![Keshav Arora — Full Stack Developer](./midnight.svg)](https://www.keshavarora.xyz/home)
 
-I build web apps for writing together, planning team projects, and keeping track of personal tasks.
+<p align="center">
+  <a href="https://www.keshavarora.xyz/home"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.keshavarora.xyz/resume.pdf">Résumé</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/keshavaroraaa">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://x.com/keshav_aroraaaa">X</a> &nbsp; · &nbsp;
+  <a href="mailto:arorakeshav762@gmail.com">Email</a>
+</p>
 
-## Selected work
+I build web apps for teams. My favorite engineering problem is keeping everyone’s work in sync when two people edit the same document or move the same task at once.
 
-| Project | What you can do |
-| --- | --- |
-| [Forma](https://github.com/keshavaroraaa/forma) | Co-edit documents with live cursors, AI-assisted drafting and document-level permissions. |
-| [Ordyn](https://github.com/keshavaroraaa/ordyn) | Plan team projects with Kanban boards, deadlines and Google Meet. |
-| [TaskMate](https://github.com/keshavaroraaa/TaskMate) | Switch between a list, a board and a calendar without duplicating tasks. |
+## Selected projects
 
-**Tools I use** · JavaScript · React · Node.js · Express · MongoDB · MySQL · Yjs
+**[Ordyn ↗](https://ordyn.keshavarora.xyz/)** &nbsp; · &nbsp; [Source](https://github.com/keshavaroraaa/ordyn)  
+Plan work on a Kanban board, assign deadlines and turn team updates into AI-generated summaries.
 
-## Activity
+**[Forma ↗](https://forma.keshavarora.xyz/)** &nbsp; · &nbsp; [Source](https://github.com/keshavaroraaa/forma)  
+Write together with live cursors, use AI to draft text and control who can edit each document.
 
-![A city of GitHub contributions over the last 26 weeks](assets/city.svg)
+**[TaskMate ↗](https://taskmate.keshavarora.xyz/)** &nbsp; · &nbsp; [Source](https://github.com/keshavaroraaa/TaskMate)  
+Switch between a list, board and calendar while working from one set of tasks.
 
-Each building represents a day. Taller buildings mean more contributions. Purple marks days with at least half the busiest day's count.
+## Engineering
 
-![An animated fish eats dots on inactive days and leaves active squares intact](assets/tank.svg)
+During my software engineering internship at **Visao Solutions**, I built REST APIs for subscriptions and invoices and connected them to a React billing dashboard.
 
-[Explore my repositories](https://github.com/keshavaroraaa?tab=repositories)
+**Core stack** &nbsp; JavaScript · React · Node.js · Express · MySQL · MongoDB · Yjs
+
+<details>
+<summary>My contribution city · 26 weeks</summary>
+
+![A skyline built from my GitHub contributions](./assets/city.svg)
+
+Each building represents one day. Taller buildings mean more contributions.
+
+![Animated activity grid with a fish swimming through inactive days](./assets/tank.svg)
+
+</details>
