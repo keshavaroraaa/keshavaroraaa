@@ -8,18 +8,19 @@
   <a href="mailto:arorakeshav762@gmail.com">Email</a>
 </p>
 
-I build web apps for teams. My favorite engineering problem is keeping everyone’s work in sync when two people edit the same document or move the same task at once.
+I build **collaborative web apps**. I’m especially interested in how two people can edit the same document without losing each other’s changes.
 
 ## Selected projects
 
-**[Ordyn ↗](https://ordyn.keshavarora.xyz/)** &nbsp; · &nbsp; [Source](https://github.com/keshavaroraaa/ordyn)  
-Plan work on a Kanban board, assign deadlines and turn team updates into AI-generated summaries.
+<p align="center"><a href="https://ordyn.keshavarora.xyz/"><img src="./Ordyn.svg" width="32%" alt="Ordyn — Team planning"></a> <a href="https://forma.keshavarora.xyz/"><img src="./Forma.svg" width="32%" alt="Forma — Live editing"></a> <a href="https://taskmate.keshavarora.xyz/"><img src="./TaskMate.svg" width="32%" alt="TaskMate — Personal tasks"></a> </p>
 
-**[Forma ↗](https://forma.keshavarora.xyz/)** &nbsp; · &nbsp; [Source](https://github.com/keshavaroraaa/forma)  
-Write together with live cursors, use AI to draft text and control who can edit each document.
+Open a card to try the app, or explore the code below.
 
-**[TaskMate ↗](https://taskmate.keshavarora.xyz/)** &nbsp; · &nbsp; [Source](https://github.com/keshavaroraaa/TaskMate)  
-Switch between a list, board and calendar while working from one set of tasks.
+**[Ordyn](https://github.com/keshavaroraaa/ordyn)** · Kanban boards, deadlines and AI summaries for project teams.
+
+**[Forma](https://github.com/keshavaroraaa/forma)** · Shared documents with live cursors and per-document permissions.
+
+**[TaskMate](https://github.com/keshavaroraaa/TaskMate)** · One task list across board, calendar and list views.
 
 ## Engineering
 
@@ -27,13 +28,10 @@ During my software engineering internship at **Visao Solutions**, I built REST A
 
 **Core stack** &nbsp; JavaScript · React · Node.js · Express · MySQL · MongoDB · Yjs
 
-<details>
-<summary>My contribution city · 26 weeks</summary>
+## Contribution city · 26 weeks
 
 ![A skyline built from my GitHub contributions](./assets/city.svg)
 
 Each building represents one day. Taller buildings mean more contributions.
 
 ![Animated activity grid with a fish swimming through inactive days](./assets/tank.svg)
-
-</details>
