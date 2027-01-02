@@ -8,7 +8,7 @@
 <a href="mailto:arorakeshav762@gmail.com"><img src="./mail.svg" alt="Email" height="44"></a>
 </p>
 
-I build **collaborative web apps**. I’m especially interested in how two people can edit the same document without losing each other’s changes.
+I engineer **real-time collaboration systems** that keep concurrent edits in sync and enforce access controls at the document level.
 
 ## Selected projects
 
@@ -26,10 +26,6 @@ During my software engineering internship at **Visao Solutions**, I built REST A
 
 **Core stack** &nbsp; JavaScript · React · Node.js · Express · MySQL · MongoDB · Yjs
 
-## Contribution city · 26 weeks
+## Contribution Galaxy
 
-![A skyline built from my GitHub contributions](./assets/city.svg)
-
-Each building represents one day. Taller buildings mean more contributions.
-
-![Animated activity grid with a fish swimming through inactive days](./assets/tank.svg)
+![GitHub activity over the last 26 weeks. Each gold star represents an active day.](./assets/galaxy.svg)
