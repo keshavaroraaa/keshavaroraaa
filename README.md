@@ -8,7 +8,7 @@
 <a href="mailto:arorakeshav762@gmail.com"><img src="./mail.svg" alt="Email" height="44"></a>
 </p>
 
-I engineer **real-time collaboration systems** that keep concurrent edits in sync and enforce access controls at the document level.
+I take **full-stack products** from concept to production, designing backend architecture, building APIs, and refining the interfaces people use every day.
 
 ## Selected projects
 
@@ -26,6 +26,4 @@ During my software engineering internship at **Visao Solutions**, I built REST A
 
 **Core stack** &nbsp; JavaScript · React · Node.js · Express · MySQL · MongoDB · Yjs
 
-## Contribution Galaxy
-
-![GitHub activity over the last 26 weeks. Each gold star represents an active day.](./assets/galaxy.svg)
+![Contribution Galaxy. GitHub activity over the last 26 weeks. Each gold star represents an active day.](./assets/galaxy.svg)

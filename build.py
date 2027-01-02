@@ -23,57 +23,73 @@ print(start,end,sum(a),active,max(a))
 from random import Random
 
 rng = Random(26)
-svg = ["""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 310" width="960" height="310">
+svg = ["""<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1104" height="368" viewBox="0 0 1104 368">
 <defs>
-<radialGradient id="sky" cx=".7" cy=".5" r=".67">
-<stop stop-color="#253676"/><stop offset=".5" stop-color="#101b42"/><stop offset="1" stop-color="#060b1e"/>
-</radialGradient>
-<radialGradient id="halo"><stop stop-color="#ffdf90"/><stop offset=".25" stop-color="#ffbb55" stop-opacity=".38"/><stop offset="1" stop-color="#ffae48" stop-opacity="0"/></radialGradient>
+<clipPath id="frame"><rect width="1104" height="368" rx="24"/></clipPath>
+<radialGradient id="cloud"><stop stop-color="#4341bd" stop-opacity=".19"/><stop offset="1" stop-color="#191c71" stop-opacity="0"/></radialGradient>
+<radialGradient id="fire"><stop stop-color="#fff"/><stop offset=".12" stop-color="#ffbc51" stop-opacity=".84"/><stop offset=".38" stop-color="#ff921a" stop-opacity=".22"/><stop offset="1" stop-color="#ff8e21" stop-opacity="0"/></radialGradient>
+<linearGradient id="trail"><stop stop-color="#ffcc80"/><stop offset="1" stop-color="#ffb856" stop-opacity="0"/></linearGradient>
+<path id="star" d="M0 -11Q1 -1 10 0Q1 1 0 11Q-1 1 -10 0Q-1 -1 0 -11"/>
+<g id="blue"><circle r="11" fill="url(#cloud)"/><use xlink:href="#star" transform="scale(.31)" fill="#91bdff"/><circle r="1" fill="#d8ebff"/></g>
 <style>
-text{font-family:Arial,sans-serif;fill:#fffbed}
-.small{font:14px monospace;fill:#bac7e5}
-.gold{fill:#ffdb91;letter-spacing:3px;font:bold 14px monospace}
+text{font-family:Arial,sans-serif;fill:#fff9e9}
 @media(prefers-reduced-motion:no-preference){
-.spark{animation:pulse 4s ease-in-out infinite}
-@keyframes pulse{50%{opacity:.42}}
-.trace{stroke-dasharray:1;animation:draw 12s ease infinite}
-@keyframes draw{0%{stroke-dashoffset:1}45%,95%{stroke-dashoffset:0;opacity:1}100%{opacity:0}}
+.light{animation:shine 3.8s ease-in-out infinite}
+@keyframes shine{50%{opacity:.48}}
+.tail{animation:fly 8s linear infinite}
+@keyframes fly{0%,25%,100%{opacity:0}4%,16%{opacity:1}25%,100%{transform:translate(-135px,60px)}}
+.trace{animation:draw 10s ease-in-out infinite;stroke-dasharray:1}
+@keyframes draw{0%{stroke-dashoffset:1}42%,93%{stroke-dashoffset:0;opacity:1}100%{opacity:0}}
 }
-</style></defs>
-<rect width="960" height="310" rx="20" fill="url(#sky)"/>"""]
-add = svg.append
-# A diffuse diagonal band of faint dust behind the activity constellation.
-for i in range(850):
-    x = rng.randrange(4,956)
-    y = rng.randrange(5,305) if i < 310 else round(rng.gauss(155-(x-640)*.37,32))
-    if 6 < y < 304 and (x > 315 or y < 26 or y > 285):
-        add(f'<circle cx="{x}" cy="{y}" r="{rng.choice([.4,.6,.9])}" fill="#cedbff" opacity="{rng.choice([.2,.4,.7])}"/>')
-
-add(f"""<title>{sum(a)} contributions across {active} active days</title>
-<text x="36" y="51" class="gold">LAST 26 WEEKS</text>
-<text x="33" y="122" font-size="62" font-weight="bold">{sum(a):,}</text>
-<text x="36" y="150" font-size="20">contributions</text>
-<text x="36" y="190" font-size="19">{active} active days</text>
-<path d="M36 220H272" stroke="#485478"/>
-<text x="36" y="251" class="small">{start:%d %b %Y} - {end:%d %b %Y}</text>
-<text x="344" y="276" class="small">One star per active day. Larger stars mark busier days.</text>""")
-# Place stars in chronological order, using separated rows for nearby days.
-points = []
-for i,n in enumerate(a):
-    if n:
-        j = len(points)
-        x = round(347 + 560*j/max(1,active-1)) if active>1 else 630
-        y = 48 + ((j*3 + 4) % 7)*29 + rng.randrange(-7,8)
-        points.append((x,y,n,start+timedelta(days=i)))
-if len(points)>1:
-    path = 'M'+' L'.join(f'{x} {y}' for x,y,_,_ in points)
-    add(f'<g fill="none" stroke="#ffdf9d"><path d="{path}" opacity=".22"/><path class="trace" d="{path}" pathLength="1" stroke-opacity=".64"/></g>')
-for x,y,n,day in points:
-    r = round(2+4*(n/max(a))**.5,1)
-    add(f"""<g transform="translate({x} {y})"><title>{day} / {n}</title>
-    <g class="spark" style="animation-delay:-{rng.random()*4:.2f}s">
-    <circle r="{5*r}" fill="url(#halo)"/>
-    <path transform="scale({r})" d="M0 -2.8L.32 -.32 2 0 .32 .32 0 2.8 -.32 .32 -2 0 -.32 -.32Z" fill="#ffe4a2"/></g>
-    <circle r="{r}" fill="#ffda82"/><circle r="{r*.55}" fill="#fff9df"/></g>""")
-add('</svg>')
+</style></defs><g clip-path="url(#frame)"><rect width="1104" height="368" fill="#020413"/>"""]
+add=svg.append
+# Dust follows a broken diagonal band across the night sky.
+for i in range(145):
+    x=rng.randrange(900)
+    y=341-.39*x-24*__import__('math').sin(x/95)+rng.gauss(0,15)
+    add(f'<ellipse cx="{x}" cy="{y:.0f}" rx="{rng.randrange(15,92)}" ry="{rng.randrange(9,36)}" fill="url(#cloud)"/>')
+for radius,count,opacity in [(.4,4600,.34),(.8,800,.26),(1.2,190,.19)]:
+    dots=[]
+    for i in range(count):
+        x=rng.randrange(1104)
+        y=rng.randrange(368) if i%9==0 else round(341-.39*x-24*__import__('math').sin(x/95)+rng.gauss(0,24))
+        if 0<y<368:
+            dots.append(f'M{x} {y}h.1')
+    add(f'<path stroke="#828bff" stroke-opacity="{opacity}" stroke-width="{2*radius}" stroke-linecap="round" d="{"".join(dots)}"/>')
+add("""<text x="31" y="51" font-size="46" font-weight="bold">Contribution Galaxy</text>
+<text x="1078" y="37" text-anchor="end" letter-spacing="1" style="font:18px monospace;fill:#a6c9f4">LAST 26 WEEKS</text>
+<g transform="translate(810 48) rotate(-24)"><g class="tail"><path d="M0 0L104 -1H0Z" fill="url(#trail)"/><circle r="9" fill="url(#fire)"/><ellipse rx="4" ry="1.3" fill="#fff6cc"/></g></g>""")
+for x,y in [(539,13),(611,32),(887,61),(1078,73),(539,308),(737,305)]:
+    add(f'<use xlink:href="#star" transform="translate({x} {y}) scale(.56)" fill="#adc8ff"/>')
+def pos(col,row):
+    return 50+40*col,89+30*row
+for col in range(26):
+    for row in range(7):
+        x,y=pos(col,row)
+        add(f'<use xlink:href="#blue" x="{x}" y="{y}"/>')
+# The first three constellations follow the artwork. Additional days fill unused stars.
+groups=[[(1,4),(2,3),(3,2),(4,1),(5,3),(6,4)],
+        [(12,3),(13,2),(14,3),(13,4)],
+        [(19,5),(20,5),(21,3),(23,2),(24,1)]]
+used=set(sum(groups,[]))
+for row in range(7):
+    for col in range(0,26,5):
+        groups.append([(c,row) for c in range(col,min(col+5,26)) if (c,row) not in used])
+activity=iter((start+timedelta(days=i),n) for i,n in enumerate(a) if n)
+from itertools import islice
+for index,group in enumerate(groups):
+    stars=list(zip([pos(*v) for v in group],islice(activity,len(group))))
+    if not stars:
+        continue
+    if len(stars)>1:
+        d='M'+'L'.join(f'{x} {y}' for (x,y),_ in stars)
+        if index==1 and len(stars)==4:
+            d+='Z'
+        add(f'<g stroke="#ffcf79" fill="none"><path d="{d}" opacity=".3"/><path class="trace" d="{d}" pathLength="1"/></g>')
+    for (x,y),(day,n) in stars:
+        scale=.75+.52*(n/max(a))**.5
+        add(f'<g transform="translate({x} {y}) scale({scale:.2f})"><title>{day} / {n}</title><circle class="light" style="animation-delay:-{rng.random()*4:.2f}s" r="22" fill="url(#fire)"/><use xlink:href="#star" fill="#ffe2a0"/><circle r="2.3" fill="white"/></g>')
+add(f"""<text x="32" y="341" font-size="21"><tspan font-weight="bold" font-size="32">{sum(a):,}</tspan> contributions <tspan fill="#aaacc4">  |  </tspan><tspan font-weight="bold" font-size="32">{active}</tspan> active days</text>
+<use xlink:href="#star" x="818" y="332" fill="#ffcf77"/>
+<text x="839" y="337" font-size="16">Brighter stars mark busier days</text></g></svg>""")
 Path('assets/galaxy.svg').write_text('\n'.join(svg),encoding='utf8')
