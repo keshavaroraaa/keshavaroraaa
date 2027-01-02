@@ -14,15 +14,15 @@ I take **full-stack products** from concept to production, designing backend arc
 
 <p align="center"><a href="https://ordyn.keshavarora.xyz/"><img src="./Ordyn.svg" width="32%" alt="Ordyn — Team planning"></a> <a href="https://forma.keshavarora.xyz/"><img src="./Forma.svg" width="32%" alt="Forma — Live editing"></a> <a href="https://taskmate.keshavarora.xyz/"><img src="./TaskMate.svg" width="32%" alt="TaskMate — Personal tasks"></a> </p>
 
-<a href="https://github.com/keshavaroraaa/ordyn"><img align="middle" src="./ordyn-source.svg" alt="Ordyn source code"></a> &nbsp; Plan sprints on a **Kanban board** and turn updates into **AI summaries**.
+<a href="https://github.com/keshavaroraaa/ordyn"><img align="middle" src="./ordyn-source.svg" alt="Ordyn source code"></a> &nbsp; Turns **Kanban activity** into AI-generated sprint briefings for project teams.
 
-<a href="https://github.com/keshavaroraaa/forma"><img align="middle" src="./forma-source.svg" alt="Forma source code"></a> &nbsp; Edit together with **live cursors** and control who can edit each document.
+<a href="https://github.com/keshavaroraaa/forma"><img align="middle" src="./forma-source.svg" alt="Forma source code"></a> &nbsp; Merges concurrent edits in real time with **Yjs** and enforces document-level permissions.
 
-<a href="https://github.com/keshavaroraaa/TaskMate"><img align="middle" src="./taskmate-source.svg" alt="TaskMate source code"></a> &nbsp; Switch between **list, board and calendar** views without duplicating tasks.
+<a href="https://github.com/keshavaroraaa/TaskMate"><img align="middle" src="./taskmate-source.svg" alt="TaskMate source code"></a> &nbsp; Keeps list, board, and calendar views in sync through a **shared task model**.
 
 ## Engineering
 
-During my software engineering internship at **Visao Solutions**, I built REST APIs for subscriptions and invoices and connected them to a React billing dashboard.
+As a **Software Engineering Intern at Visao Solutions**, I built the subscription and invoicing features of a billing platform, from **REST APIs** backed by MySQL to the **React dashboard** used to manage them.
 
 **Core stack** &nbsp; JavaScript · React · Node.js · Express · MySQL · MongoDB · Yjs
 
